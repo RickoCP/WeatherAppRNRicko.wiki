@@ -45,7 +45,7 @@ As with various architectures, the primary purpose of a clean architecture is to
 * Both high-level and low-level modules rely on abstraction..
 
 ## Data Flow
-[[https://github.com/RickoCP/WeatherAppRNRicko/blob/dev/_readme/clean_architecture_main.PNG|alt=Data Flow]]
+[[https://github.com/RickoCP/WeatherAppRNRicko/blob/dev/_readme/clean_architecture_dataflow.PNG|alt=Data Flow]]
 
 1. UI calls method from Presenter/ViewModel.
 2. Presenter/ViewModel executes Use case.
